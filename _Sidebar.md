@@ -4,7 +4,6 @@
 
 ### Design Thinking
 
-- [[1. Team Information]]
 - [[2. Pertinent Information Gathering]]
 - [[3. Problem Definition]]
 - [[4. Concept Generation]]
